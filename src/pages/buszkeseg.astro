@@ -47,7 +47,7 @@ for (const [path, module] of Object.entries(graduateImages)) {
               </div>
               {gradImage ? (
                 <div class="graduate-image" data-lightbox>
-                  <Image src={gradImage} alt={`${grad.dogName} és ${grad.ownerName}`} width={400} height={400} quality={90} />
+                  <Image src={gradImage} alt={`${grad.dogName} és ${grad.ownerName}`} width={400} height={400} quality={90} style={grad.imagePosition ? `object-position: ${grad.imagePosition}` : undefined} />
                 </div>
               ) : (
                 <div class="graduate-avatar">

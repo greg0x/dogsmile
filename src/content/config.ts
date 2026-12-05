@@ -78,6 +78,7 @@ const graduates = defineCollection({
     dogName: z.string(),
     displayName: z.string().optional(),
     image: z.string().optional(),
+    imagePosition: z.string().optional(),
     course: z.string().optional(),
   })),
 });

@@ -78,5 +78,8 @@
   { "ownerName": "Jázmin és Dávid", "dogName": "Lili", "displayName": "Jázmin, Dávid és Lili", "image": "Jázmin, Dávid és Lili.jpg" },
   { "ownerName": "Adri", "dogName": "Cili", "image": "Adri és Cili.jpg" },
   { "ownerName": "Saci", "dogName": "Lilo", "image": "Saci és Lilo.jpg" },
-  { "ownerName": "Szabolcs", "dogName": "Kókusz", "image": "Szabolcs és Kókusz.jpg" }
+  { "ownerName": "Szabolcs", "dogName": "Kókusz", "image": "Szabolcs és Kókusz.jpg" },
+  { "ownerName": "Attila", "dogName": "Jokó", "image": "Attila és Jokó.jpg", "imagePosition": "top" },
+  { "ownerName": "Bianka és Endre", "dogName": "Málna és Doni", "displayName": "Bianka, Endre, Málna és Doni", "image": "Bianka, Endre, Málna és Doni.jpg" },
+  { "ownerName": "Zsófi és Ádám", "dogName": "Neo", "displayName": "Zsófi, Ádám és Neo", "image": "Zsófi, Ádám és Neo.jpg", "imagePosition": "top" }
 ]
